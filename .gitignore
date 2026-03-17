@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+
+# Power BI temporary files
+*.tmp
+*.log
+
+# Python / environment files (future proof)
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# OS generated files
+Thumbs.db
